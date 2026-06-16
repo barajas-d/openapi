@@ -1,0 +1,37 @@
+.pre-commit-config.yaml
+  s_41cc6d7336d417::t_61bdbd8ddc88e0 27-29
+  s_41cc6d7336d417::t_64e353f3115418 1-20,22-26,30-31
+  s_41cc6d7336d417::t_193731fb4ddf03 21
+.yamllint.yaml
+  s_41cc6d7336d417::t_56e3a22c8a2fc2 1-11,13
+  s_41cc6d7336d417::t_ebf15125603391 12
+README.md
+  h_7b86ed8346acdd 10
+.hooks/check-json-twins.py
+  s_41cc6d7336d417::t_cfde6de4b23ca7 1-29
+.hooks/check-json-twins.sh
+  s_41cc6d7336d417::t_270a3ab3f55032 1-24
+fixtures3.json
+  s_41cc6d7336d417::t_8d710d5f406d72 17,162,193,215,315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "5045eb246496c25cce850ec4d3f64754c9f0ef86",
+  "prompts": {},
+  "humans": {
+    "h_7b86ed8346acdd": {
+      "author": "Diego Gerardo Barajas Suarez <diego.barajassuarez@mercadolibre.com.co>"
+    }
+  },
+  "sessions": {
+    "s_41cc6d7336d417": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "17623663-6cc2-436c-ac80-653bc9c273ff",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Diego Gerardo Barajas Suarez <diego.barajassuarez@mercadolibre.com.co>"
+    }
+  }
+}
