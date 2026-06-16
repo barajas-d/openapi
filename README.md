@@ -7,7 +7,7 @@
 Machine-readable, standards-compliant OpenAPI 3.1 specification for all MercadoPago API endpoints
 across 7 countries in Latin America: Argentina, Brazil, Mexico, Chile, Colombia, Peru, and Uruguay.
 
----
+-----
 
 ## Files
 

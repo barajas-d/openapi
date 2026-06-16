@@ -1,0 +1,31 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+        args: [--allow-multiple-documents]
+      - id: check-json
+      - id: check-merge-conflict
+      - id: mixed-line-ending
+        args: [--fix=lf]
+      - id: no-commit-to-branch
+        args: [--branch, main]
+
+  - repo: https://github.com/adrienverge/yamllint
+    rev: v1.37.1
+    hooks:
+      - id: yamllint
+        args: [-c, .yamllint.yaml]
+        files: ^(schemas|overlays)/.+\.yaml$
+
+  - repo: local
+    hooks:
+      - id: sync-json-twins
+        name: JSON twins must be in sync with YAML sources
+        language: python
+        entry: python .hooks/check-json-twins.py
+        additional_dependencies: [pyyaml]
+        pass_filenames: false
+        files: \.(yaml|json)$
